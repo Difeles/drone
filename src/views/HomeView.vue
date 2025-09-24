@@ -1,9 +1,9 @@
 <script setup>
-import TheWelcome from '../components/TheWelcome.vue'
+import UploadFile from '@/components/UploadFile.vue'
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+    <UploadFile />
   </main>
 </template>
